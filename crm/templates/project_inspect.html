@@ -49,7 +49,7 @@
         {% image instance.logo fill-128x128-c80 class="img-fluid right" %}
     </h2>
 
-    {{instance.original_description|safe}}
+    {{instance.original_description|linebreaksbr}}
 
     <h2><i class="icon icon-fa-list"></i> Budget</h2>
     {% if instance.daily_rate %}<p>Daily rate: <i class="icon icon-fa-euro"></i>{{ instance.daily_rate }}</p>{% endif %}
